@@ -41,7 +41,7 @@ O código em português está em [`pt/`](pt/). `capitulos/` acompanha o livro; `
 - **[Docker One](../docker-one/)** — o container é um Linux com recorte
 - **[CI/CD One](../cicd-one/)** — o runner é um Linux que roda o seu script
 - **[Cloud One](../cloud-one/)** — a VM é Linux com conta
-- **[Git One](https://www.pensarbem.com.br/git-one)** — versionar no mesmo terminal — materiais ainda vão entrar
+- **[Git One](../git-one/)** — versionar no mesmo terminal
 
 ## Licença
 

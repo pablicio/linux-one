@@ -7,7 +7,7 @@
 </p>
 
 
-Terminal, shell e as ferramentas que todo mundo usa todo dia. Não é um manual de certificações: é o chão em que Docker, CI e Cloud apoiam o pé.
+Terminal, shell e as ferramentas do dia a dia. Docker, CI e Cloud apoiam o pé aqui.
 
 ```mermaid
 flowchart LR

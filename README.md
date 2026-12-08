@@ -11,11 +11,11 @@
 </p>
 
 
-Terminal, shell e as ferramentas que todo mundo usa todo dia. Não é um manual de certificações: é o chão em que Docker, CI e Cloud apoiam o pé.
+Terminal, shell e as ferramentas do dia a dia. Docker, CI e Cloud apoiam o pé aqui.
 
 <p align="center">
-  [![Prévia e compra](https://img.shields.io/badge/Pensar_Bem-prévia_e_compra-009739?style=for-the-badge)](https://www.pensarbem.com.br/linux-one)
-  [![Amazon](https://img.shields.io/badge/Amazon-comprar-FF9900?style=for-the-badge)](https://www.amazon.com.br/dp/B0HQ4WJMMV)
+  <a href="https://www.pensarbem.com.br/linux-one"><img src="https://img.shields.io/badge/Prévia-Pensar_Bem-009739?style=for-the-badge" alt="Prévia e compra"></a>
+  <a href="https://www.amazon.com.br/dp/B0HQ4WJMMV"><img src="https://img.shields.io/badge/Amazon-comprar-FF9900?style=for-the-badge" alt="Amazon"></a>
 </p>
 
 ## Arquitetura

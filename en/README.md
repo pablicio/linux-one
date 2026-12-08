@@ -11,11 +11,11 @@
 </p>
 
 
-Terminal, shell and the tools everyone uses every day. Not a certification manual: the floor Docker, CI and Cloud stand on.
+Terminal, shell, and the tools of the working day. Docker, CI, and Cloud stand on this floor.
 
 <p align="center">
-  [![Preview](https://img.shields.io/badge/Pensar_Bem-preview-009739?style=for-the-badge)](https://www.pensarbem.com.br/linux-one)
-  [![Amazon](https://img.shields.io/badge/Amazon-buy-FF9900?style=for-the-badge)](https://www.amazon.com.br/dp/B0HQ4WJMMV)
+  <a href="https://www.pensarbem.com.br/linux-one"><img src="https://img.shields.io/badge/Preview-Pensar_Bem-009739?style=for-the-badge" alt="Preview"></a>
+  <a href="https://www.amazon.com.br/dp/B0HQ4WJMMV"><img src="https://img.shields.io/badge/Amazon-buy-FF9900?style=for-the-badge" alt="Amazon"></a>
 </p>
 
 ## Architecture
@@ -34,7 +34,7 @@ This title teaches the tool in the environment itself — the shell, the pipelin
 
 
 
-Portuguese sources live in [`pt/`](../pt/). Chapter folders follow the book; `projeto-final/`, when present, is the system at the last chapter.
+Portuguese sources are in [`pt/`](../pt/). `capitulos/` follows the book. `projeto-final/`, if it's there, is the system at the last chapter.
 
 ## How this book connects
 
